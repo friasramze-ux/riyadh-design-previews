@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title id="pageTitle">معاينة تصميم غير رسمية</title>
+<meta name="description" id="pageDesc" content="معاينة تصميم تجريبية غير رسمية لموقع إلكتروني عربي متجاوب — ليست الموقع الرسمي للنشاط.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شريط المعاينة التجريبية غير الرسمية — يُحذف نهائياً عند الاتفاق والتسليم الرسمي -->
+<div id="demoBar" role="note" aria-label="تنبيه معاينة غير رسمية">
+  <div class="demo-bar-text">
+    <strong>معاينة تصميم تجريبية غير رسمية — ليست الموقع الرسمي للنشاط</strong>
+    <span class="demo-note">أي اتفاق أو دفع يتم فقط بعد تأكيد خطي عبر ولي الأمر. هذه الصفحة للعرض المبدئي فقط ولا تتضمّن أي التزام تعاقدي.</span>
+  </div>
+  <button id="makeMineBtn" type="button">باقات التفعيل المقترحة</button>
+</div>
+
+<header class="site-header">
+  <a class="logo" href="#top" id="logoName">اسم النشاط</a>
+  <nav>
+    <a href="#services">الخدمات</a>
+    <a href="#gallery">المعرض</a>
+    <a href="#reviews">آراء العملاء</a>
+    <a href="#visit">الموقع والدوام</a>
+  </nav>
+  <a class="btn btn-whatsapp small" id="headerWa" href="#" target="_blank" rel="noopener noreferrer">التواصل</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <div class="badges-row">
+        <span class="badge" id="heroBadge">الرياض</span>
+        <span class="rating-pill" id="ratingPill"></span>
+      </div>
+      <h1 id="heroTitle">تصور تصميمي مقترح</h1>
+      <p class="hero-sub" id="heroSub">معاينة تصميم تجريبية لصفحة تعريفية عربية متجاوبة.</p>
+      <div class="hero-actions">
+        <a class="btn btn-whatsapp" id="heroWa" href="#" target="_blank" rel="noopener noreferrer">الانتقال لوسيلة التواصل</a>
+        <a class="btn btn-outline" id="heroCall" href="#">الاتصال بالنشاط</a>
+      </div>
+      <p class="hero-hours" id="heroHours"></p>
+    </div>
+    <div class="hero-media">
+      <img id="heroImg" src="" alt="صورة توضيحية عامة للصالون">
+      <span class="img-caption">صورة توضيحية مرخّصة من Unsplash — تُستبدل بصور النشاط الحقيقية بعد الموافقة</span>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <h2>الخدمات والأسعار (مرجع أولي)</h2>
+    <p class="section-sub" id="pricesNote"></p>
+    <div class="cards" id="servicesGrid"></div>
+  </section>
+
+  <section class="section alt" id="gallery">
+    <h2>معرض صور توضيحية</h2>
+    <p class="section-sub">صور عامة مرخّصة من Unsplash لأغراض المعاينة فقط، وتُستبدل بصور النشاط الرسمية المملوكة له عند التفعيل.</p>
+    <div class="gallery" id="galleryGrid"></div>
+  </section>
+
+  <section class="section" id="reviews">
+    <h2 id="reviewsTitle">مساحة آراء العملاء الموثّقة</h2>
+    <p class="section-sub" id="reviewsSub"></p>
+    <div class="cards" id="reviewsGrid"></div>
+  </section>
+
+  <section class="section alt" id="visit">
+    <h2>الموقع وساعات العمل</h2>
+    <div class="visit-grid">
+      <div>
+        <h3>العنوان</h3>
+        <p id="addressText"></p>
+        <h3>ساعات العمل المرجعية</h3>
+        <p id="hoursText"></p>
+        <div class="source-links" id="sourceLinks"></div>
+      </div>
+      <div class="visit-actions">
+        <a class="btn btn-whatsapp" id="visitWa" href="#" target="_blank" rel="noopener noreferrer">وسيلة التواصل العامة</a>
+        <a class="btn btn-outline" id="visitCall" href="#">الاتصال بالنشاط</a>
+        <a class="btn btn-map" id="visitMap" href="#" target="_blank" rel="noopener noreferrer">عرض الموقع على خرائط قوقل</a>
+        <a class="btn btn-outline small" id="secondaryWaBtn" href="#" target="_blank" rel="noopener noreferrer" style="display:none"></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>معاينة تصميم تجريبية غير رسمية — ليست الموقع الرسمي للنشاط</strong></p>
+  <p>© <span id="year"></span> نموذج عرض تجريبي خاص بـ <span id="footerName">اسم النشاط</span></p>
+  <p class="footer-note">جميع الأسماء والعلامات التجارية المذكورة مملوكة لأصحابها، ولا يعني إدراجها أي انتماء أو تمثيل أو اعتماد رسمي. أُعدّ هذا النموذج باستخدام معلومات عامة أولية قابلة للتحديث، وتُحذف الصفحة أو تُعدّل فوراً عند طلب صاحب النشاط.</p>
+  <p class="footer-note">التراخيص: خط Tajawal من Google Fonts (رخصة SIL OFL 1.1)، والصور التوضيحية من Unsplash (ترخيص Unsplash التجاري المجاني)، والأيقونات مرسومة بشيفرة SVG عامة مخصّصة دون شعارات طرف ثالث.</p>
+</footer>
+
+<!-- زر تواصل عائم بأيقونة محادثة عامة -->
+<a id="floatWa" href="#" target="_blank" rel="noopener noreferrer" aria-label="الانتقال إلى وسيلة التواصل العامة للنشاط">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+  </svg>
+</a>
+
+<!-- نافذة باقات التفعيل المقترحة -->
+<div class="modal-backdrop" id="claimModal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="closeModal" type="button" aria-label="إغلاق">×</button>
+    <span class="modal-kicker">مقترح تصميم غير ملزم — للمراجعة فقط</span>
+    <h2 id="modalTitle">باقات تفعيل مقترحة لـ <span id="modalBizName"></span></h2>
+    <p class="modal-intro">الباقات والأسعار أدناه مقترحات مبدئية؛ النطاق النهائي وموعد التسليم والدومين والاستضافة تخضع لمراجعة خطية وموافقة الطرفين قبل أي التزام.</p>
+    <div class="pkg-grid">
+      <div class="pkg">
+        <h3>باقة الانطلاق</h3>
+        <div class="pkg-price">299 ريال</div>
+        <ul>
+          <li>إزالة شريط المعاينة غير الرسمية</li>
+          <li>استبدال الصور والأسعار ببياناتكم المعتمدة</li>
+          <li>أزرار اتصال وروابط حجز مباشرة</li>
+          <li>الاستضافة والتعديلات حسب الاتفاق الخطي</li>
+        </ul>
+      </div>
+      <div class="pkg featured">
+        <h3>الباقة الأساسية</h3>
+        <div class="pkg-price">399 ريال</div>
+        <ul>
+          <li>كل مزايا باقة الانطلاق</li>
+          <li>ربط دومين خاص (حسب الاتفاق والتكلفة)</li>
+          <li>إعداد HTTPS ورابط خرائط قوقل</li>
+          <li>موعد التسليم والدعم حسب الاتفاق الخطي</li>
+        </ul>
+      </div>
+      <div class="pkg">
+        <h3>باقة النمو</h3>
+        <div class="pkg-price">799 ريال</div>
+        <ul>
+          <li>كل مزايا الباقة الأساسية</li>
+          <li>صفحة إضافية للعروض أو التعريف بالنشاط</li>
+          <li>تحسين أساسيات الظهور في البحث وربط إنستغرام</li>
+          <li>جولات التعديل والدعم حسب الاتفاق الخطي</li>
+        </ul>
+      </div>
+    </div>
+    <p class="modal-pay">تنبيه قانوني: أي اتفاق أو دفع أو نقل ملكية ملفات يتم فقط بعد تأكيد خطي عبر ولي الأمر، وتُشارك تفاصيل الدفع والفاتورة ضمن الاتفاقية الخاصة فقط.</p>
+    <div class="modal-actions">
+      <p class="modal-placeholder-note">لا يُنشر أي بريد دفع أو بيانات مالية في صفحة المعاينة العامة. لطلب التفعيل أو طلب إزالة المعاينة، يُرجى الرد عبر قناة التواصل التي وصلك منها هذا الرابط.</p>
+      <button class="btn btn-outline" id="closeModalBtn" type="button">العودة للمعاينة</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
